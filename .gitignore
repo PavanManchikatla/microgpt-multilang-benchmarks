@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+microgpt_bench_c
+microgpt_bench_cpp
+microgpt_bench_rust
